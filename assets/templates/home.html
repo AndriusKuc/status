@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+{{template "head" .}}
+<title>{{.Name}}: {{.Tagline}}</title>
+<meta name="description" content="A free HTTP status code API that answers with Balkan food. {{.Count}} status codes, each with a poster, a web page and a JSON document.">
+<link rel="canonical" href="{{.Links.Home}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{.Name}}">
+<meta property="og:description" content="{{.Tagline}}">
+<meta property="og:url" content="{{.Links.Home}}">
+<meta property="og:image" content="{{.Links.Image .Sample.Code}}">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="cloth">
+  <div class="wrap hero">
+    <div class="card">
+      <h1 class="sign">{{.Name}}</h1>
+      <p class="lede">{{.Tagline}}</p>
+      <p>
+        Put a three digit status code in the address and the waiter brings a
+        poster. {{.Count}} codes are on the menu.
+      </p>
+      {{template "slip" .Usage}}
+      <p class="aside">
+        Swap <code>.jpg</code> for <code>.json</code> to get the dish as data,
+        or leave the extension off for its page. Try
+        <a href="{{.Links.Page .Sample.Code}}">{{.Sample.Code}}</a>,
+        <a href="{{.Links.Page 404}}">404</a> or
+        <a href="{{.Links.Page 418}}">418</a>.
+      </p>
+      <nav class="jump" aria-label="Status classes">
+        {{range .Sections}}<a href="#{{.Course.Label}}">{{.Course.Label}}</a>{{end}}
+      </nav>
+    </div>
+    <a class="hero-poster" href="{{.Links.Page .Sample.Code}}">
+      <img src="{{.Links.Image .Sample.Code}}" width="1000" height="875"
+           alt="Poster: {{.Sample.Code}} {{.Sample.Title}}, pictured as {{.Sample.Dish.Name}}">
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+{{range .Sections}}
+  <section class="course" id="{{.Course.Label}}">
+    <header class="course-head">
+      <h2 class="course-class">{{.Course.Label}}</h2>
+      <p class="course-name">
+        {{.Course.Name}}
+        <span class="course-saying" lang="sr-Latn">„{{.Course.Saying}}”</span>
+        <span class="course-translation">{{.Course.Translation}}</span>
+      </p>
+    </header>
+    <ul class="grid">
+    {{range .Items}}
+      <li>
+        <a class="dish" href="{{$.Links.Page .Code}}">
+          <img src="{{$.Links.Small .Code}}" width="400" height="350" loading="lazy"
+               alt="{{.Code}} {{.Title}}: {{.Dish.Name}}">
+          <span class="line">
+            <span class="line-name">{{.Dish.Name}}</span>
+            <span class="line-dots" aria-hidden="true"></span>
+            <span class="line-code">{{.Code}}</span>
+          </span>
+        </a>
+      </li>
+    {{end}}
+    </ul>
+  </section>
+{{end}}
+</main>
+
+{{template "footer" .}}
+</body>
+</html>

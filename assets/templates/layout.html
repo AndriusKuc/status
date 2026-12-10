@@ -1,0 +1,35 @@
+{{define "head"}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="{{.Links.Static "favicon.svg"}}" type="image/svg+xml">
+<link rel="preload" href="{{.Links.Static "fonts/Anton-Regular.ttf"}}" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="{{.Links.Static "fonts/CourierPrime-Regular.ttf"}}" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="{{.Links.Static "style.css"}}">
+<script src="{{.Links.Static "copy.js"}}" defer></script>
+{{end}}
+
+{{define "slip"}}
+<div class="slip">
+  <span class="slip-label">{{.Label}}</span>
+  <code class="slip-url">{{.URL}}</code>
+  <button class="slip-copy" type="button" data-copy="{{.URL}}">Copy</button>
+</div>
+{{end}}
+
+{{define "footer"}}
+<footer class="footer">
+  <div class="wrap">
+    <p>
+      {{.Name}} is a small Go service. The whole menu is also available as
+      <a href="{{.Links.Menu}}">menu.json</a>.
+    </p>
+    <p>
+      Photographs come from Wikimedia Commons and keep their own licences;
+      each dish page names its photographer. Inspired by
+      <a href="https://http.pizza/">http.pizza</a> and
+      <a href="https://http.cat/">http.cat</a>.
+    </p>
+    <p>Prijatno!</p>
+  </div>
+</footer>
+{{end}}

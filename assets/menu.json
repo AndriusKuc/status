@@ -1,0 +1,964 @@
+{
+  "courses": [
+    {
+      "class": 1,
+      "name": "Informational",
+      "saying": "Samo momenat.",
+      "translation": "Just a moment."
+    },
+    {
+      "class": 2,
+      "name": "Success",
+      "saying": "Izvolite.",
+      "translation": "Here you are."
+    },
+    {
+      "class": 3,
+      "name": "Redirection",
+      "saying": "Nije ovde, tamo preko.",
+      "translation": "Not here, over there."
+    },
+    {
+      "class": 4,
+      "name": "Client error",
+      "saying": "Ne može.",
+      "translation": "Can't be done."
+    },
+    {
+      "class": 5,
+      "name": "Server error",
+      "saying": "Kuhinja ne radi.",
+      "translation": "The kitchen is closed."
+    }
+  ],
+  "items": [
+    {
+      "code": 100,
+      "title": "Continue",
+      "dish": {
+        "name": "Slatko",
+        "about": "Whole fruit preserved in thick syrup. In Serbian homes a guest is welcomed with a spoonful of slatko and a glass of water."
+      },
+      "note": "You have been received. Take one spoonful, drink the water, and carry on with the visit.",
+      "photo": {
+        "author": "Тиверополник",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BB%D0%B0%D1%82%D0%BA%D0%BE_%D0%BE%D0%B4_%D0%B4%D1%83%D1%9A%D0%B0.jpg"
+      }
+    },
+    {
+      "code": 101,
+      "title": "Switching Protocols",
+      "dish": {
+        "name": "Špricer",
+        "about": "White wine topped up with sparkling mineral water: špricer in Serbia, gemišt in Croatia."
+      },
+      "note": "Somewhere around the second litre, the table agrees to switch from wine to wine with bubbles.",
+      "photo": {
+        "author": "Frka",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gemi%C5%A1t_(vino-voda).jpg"
+      }
+    },
+    {
+      "code": 102,
+      "title": "Processing",
+      "dish": {
+        "name": "Fiš paprikaš",
+        "about": "A fiery paprika fish stew from the Danube and Drava plains, cooked in a cauldron hung over an open fire."
+      },
+      "note": "The request is in the kotlić. Nobody can say when it will be done, and asking again will not help.",
+      "photo": {
+        "author": "Croom",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szl%C3%A9m.jpg"
+      }
+    },
+    {
+      "code": 103,
+      "title": "Early Hints",
+      "dish": {
+        "name": "Pečene paprike",
+        "about": "Red peppers charred on the stove in early autumn, the first step towards ajvar."
+      },
+      "note": "The whole street smells of roasting peppers. Nothing has been served yet, but you already know what is coming.",
+      "photo": {
+        "author": "Franciop",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Red_Peppers_on_grill.jpg"
+      }
+    },
+    {
+      "code": 200,
+      "title": "OK",
+      "dish": {
+        "name": "Burek",
+        "about": "Thin dough rolled around minced meat and baked until crisp, sold by weight from early morning."
+      },
+      "note": "Warm burek and a cup of yoghurt. The request has succeeded and no further questions are needed.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Meat_burek_(GAK_bakery,_Belgrade,_Serbia).jpg"
+      }
+    },
+    {
+      "code": 201,
+      "title": "Created",
+      "dish": {
+        "name": "Flija",
+        "about": "A dish from Kosovo and Albania built from dozens of thin batter layers, each baked under a hot lid before the next is poured."
+      },
+      "note": "A new resource, created one layer at a time. It takes the whole afternoon and most of the family.",
+      "photo": {
+        "author": "Ardianlumi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Flia_(or_fli_or_flija).jpg"
+      }
+    },
+    {
+      "code": 202,
+      "title": "Accepted",
+      "dish": {
+        "name": "Roštilj",
+        "about": "The charcoal grill, and by extension everything cooked on it."
+      },
+      "note": "Your order is on the grill. That is not the same as your order being ready.",
+      "photo": {
+        "author": "Mandic Milan",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cevapi_Novi_Pazar_-_panoramio_(1).jpg"
+      }
+    },
+    {
+      "code": 203,
+      "title": "Non-Authoritative Information",
+      "dish": {
+        "name": "Baklava",
+        "about": "Layers of filo, chopped nuts and syrup, cut into diamonds and eaten from Sarajevo to Athens to Istanbul."
+      },
+      "note": "Everyone at the table knows exactly where baklava was invented. No two of them name the same place.",
+      "photo": {
+        "author": "Chitrapa",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Baklava_displayed_on_a_white_plate.jpg"
+      }
+    },
+    {
+      "code": 204,
+      "title": "No Content",
+      "dish": {
+        "name": "Soc",
+        "about": "The thick grounds left at the bottom of the cup after a Bosnian coffee. Turn the cup over and someone will read your fortune in them."
+      },
+      "note": "The request was fulfilled and the cup is empty. What is left is not content, it is a forecast.",
+      "photo": {
+        "author": "Álvaro de la Paz Franco",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Restos_de_caf%C3%A9_para_adivinar.jpg"
+      }
+    },
+    {
+      "code": 205,
+      "title": "Reset Content",
+      "dish": {
+        "name": "Tarator",
+        "about": "A cold Bulgarian soup of yoghurt, cucumber, garlic, dill and walnuts."
+      },
+      "note": "After the grill and before whatever comes next, a bowl of tarator returns you to your initial state.",
+      "photo": {
+        "author": "Sumit Surai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bulgarian_Tarator.jpg"
+      }
+    },
+    {
+      "code": 206,
+      "title": "Partial Content",
+      "dish": {
+        "name": "Gibanica",
+        "about": "A Serbian pie of crumpled filo, eggs and white cheese, baked in a tray and cut into pieces."
+      },
+      "note": "You asked for a piece, not the tray. Send another range request when you are ready for more.",
+      "photo": {
+        "author": "Fraxinus Croat",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gibanica2.JPG"
+      }
+    },
+    {
+      "code": 207,
+      "title": "Multi-Status",
+      "dish": {
+        "name": "Meze",
+        "about": "A shared platter of cured meat, cheese, kajmak, olives and pickles that opens the meal."
+      },
+      "note": "One plate, many independent results. The cheese succeeded, the pršut is gone and the olives are untouched.",
+      "photo": {
+        "author": "Tradition on a Plate",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Meze_Daska.jpg"
+      }
+    },
+    {
+      "code": 208,
+      "title": "Already Reported",
+      "dish": {
+        "name": "Sarma",
+        "about": "Pickled cabbage leaves rolled around minced meat and rice, cooked slowly in a big pot."
+      },
+      "note": "You had it yesterday and the day before. Sarma improves every time it is reheated, so expect it again tomorrow.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg"
+      }
+    },
+    {
+      "code": 226,
+      "title": "IM Used",
+      "dish": {
+        "name": "Ajvar",
+        "about": "A relish of roasted red peppers, peeled, minced and simmered for hours, then sealed in jars for winter."
+      },
+      "note": "The response is a pepper with several manipulations applied: roasted, peeled, ground and stirred for half a day.",
+      "photo": {
+        "author": "Mila Atkovska",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg"
+      }
+    },
+    {
+      "code": 300,
+      "title": "Multiple Choices",
+      "dish": {
+        "name": "Pita",
+        "about": "The family of filo pies: sirnica with cheese, zeljanica with spinach, krompiruša with potato and burek with meat."
+      },
+      "note": "Cheese, spinach, potato or meat. The baker will wait while you decide, but the queue behind you will not.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pita_zeljanica_sirnica.JPG"
+      }
+    },
+    {
+      "code": 301,
+      "title": "Moved Permanently",
+      "dish": {
+        "name": "Kačamak",
+        "about": "Cornmeal cooked into a thick porridge and served with cheese and kajmak in the mountains of Montenegro, Serbia and Bulgaria."
+      },
+      "note": "Maize crossed the Atlantic some four hundred years ago and never went back. Update your bookmarks.",
+      "photo": {
+        "author": "Ssofija",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%87%D0%B0%D0%BC%D0%B0%D0%BA_%D1%81%D0%BE_%D0%BA%D0%B8%D1%81%D0%B5%D0%BB%D0%BE_%D0%BC%D0%BB%D0%B5%D0%BA%D0%BE_%D0%B8_%D0%BF%D0%B0%D1%80%D1%87%D0%B5_%D1%81%D0%B8%D1%80%D0%B5%D1%9A%D0%B5.jpg"
+      }
+    },
+    {
+      "code": 302,
+      "title": "Found",
+      "dish": {
+        "name": "Tartufi",
+        "about": "Truffles from the oak forests of Istria, shaved over fuži pasta or scrambled eggs."
+      },
+      "note": "Found, under an oak near Motovun, by a dog. Next time they will be somewhere else.",
+      "photo": {
+        "author": "Kork",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Truffles_black_Croatia.jpg"
+      }
+    },
+    {
+      "code": 303,
+      "title": "See Other",
+      "dish": {
+        "name": "Sirnica",
+        "about": "A Bosnian filo pie filled with fresh cheese."
+      },
+      "note": "In Sarajevo there is no such thing as burek with cheese. Burek is meat. What you want is listed under another name: see sirnica.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sirnica_(Burek).JPG"
+      }
+    },
+    {
+      "code": 304,
+      "title": "Not Modified",
+      "dish": {
+        "name": "Zimnica",
+        "about": "The winter store: jars of pickled peppers, cucumbers, ajvar and jam put up every autumn."
+      },
+      "note": "Nothing has changed since you last looked. Serve from the cache in the pantry.",
+      "photo": {
+        "author": "Boris Dimitrov",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zimnica.jpg"
+      }
+    },
+    {
+      "code": 305,
+      "title": "Use Proxy",
+      "dish": {
+        "name": "Japrak",
+        "about": "Vine leaves wrapped around rice and minced meat; japrak, dolma or sarmice, depending on the kitchen."
+      },
+      "note": "The filling cannot be reached directly. All requests go through a vine leaf.",
+      "photo": {
+        "author": "Geoff Peters",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dolmades_with_Tomato_Wedges_(5045977233).jpg"
+      }
+    },
+    {
+      "code": 307,
+      "title": "Temporary Redirect",
+      "dish": {
+        "name": "Tavče gravče",
+        "about": "Macedonian white beans baked with onion and paprika in an earthenware pan, a Friday staple."
+      },
+      "note": "It is a fasting day, so requests for meat are redirected to beans. Try the original address again tomorrow.",
+      "photo": {
+        "author": "Oliver Manev",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B0%D0%B2_%D0%B2%D0%BE_%D1%82%D0%B0%D0%B2%D0%B0(%D1%82%D0%B0%D1%84%D1%87%D0%B5_%D0%B3%D1%80%D0%B0%D0%B2%D1%87%D0%B5)_(3).jpg"
+      }
+    },
+    {
+      "code": 308,
+      "title": "Permanent Redirect",
+      "dish": {
+        "name": "Šljive",
+        "about": "Plums, the fruit Serbia and Bosnia are proudest of: eaten fresh, dried, cooked into jam or distilled."
+      },
+      "note": "Much of the harvest is redirected into the still and comes out as šljivovica. The redirect is permanent.",
+      "photo": {
+        "author": "Pokrajac",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%A0ljive.JPG"
+      }
+    },
+    {
+      "code": 400,
+      "title": "Bad Request",
+      "dish": {
+        "name": "Gyros",
+        "about": "Meat shaved from a vertical spit and wrapped in pita with tomato, onion, tzatziki and fries."
+      },
+      "note": "No onion, no tzatziki, no tomato, no fries and no pita. The cook cannot make sense of the request.",
+      "photo": {
+        "author": "Elgaard",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Nafplio_Gyros.jpg"
+      }
+    },
+    {
+      "code": 401,
+      "title": "Unauthorized",
+      "dish": {
+        "name": "Krofne",
+        "about": "Soft yeast doughnuts, fried in the morning and filled with apricot jam."
+      },
+      "note": "They are cooling in baba's kitchen. Before you take one you will be asked to identify yourself: „Čiji si ti?” Whose child are you?",
+      "photo": {
+        "author": "Biljana Milenković SD",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Doma%C4%87e_krofne.jpg"
+      }
+    },
+    {
+      "code": 402,
+      "title": "Payment Required",
+      "dish": {
+        "name": "Riba na gradele",
+        "about": "Whole fish grilled over embers on the Adriatic coast and dressed with olive oil, garlic and parsley."
+      },
+      "note": "Priced by the kilo. The weight of your fish will be disclosed together with the bill.",
+      "photo": {
+        "author": "Ellicrum",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bar_commun_grill%C3%A9.jpg"
+      }
+    },
+    {
+      "code": 403,
+      "title": "Forbidden",
+      "dish": {
+        "name": "Ratluk",
+        "about": "Soft cubes of starch and sugar dusted with icing sugar and served beside coffee; lokum or Turkish delight elsewhere."
+      },
+      "note": "The good box is in the cabinet and it is for guests. You live here, so you are not a guest.",
+      "photo": {
+        "author": "Chris Brown",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Turkish_Delight_lokum.jpg"
+      }
+    },
+    {
+      "code": 404,
+      "title": "Not Found",
+      "dish": {
+        "name": "Prazan tanjir",
+        "about": "An empty plate. A common sight shortly after anything good is served."
+      },
+      "note": "„Nema.” It is on the menu, it was here this morning, and there is none.",
+      "photo": {
+        "author": "LunaEatsTuna",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Food_was_bad_silent_service_code.jpg"
+      }
+    },
+    {
+      "code": 405,
+      "title": "Method Not Allowed",
+      "dish": {
+        "name": "Luk",
+        "about": "Raw chopped onion, the side that comes with ćevapi and pljeskavica whether or not anyone ordered it."
+      },
+      "note": "DELETE /luk is not allowed on this resource. The onion comes with the ćevapi.",
+      "photo": {
+        "author": "Fanny Schertzer",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cevapi_with_kajmak.jpg"
+      }
+    },
+    {
+      "code": 406,
+      "title": "Not Acceptable",
+      "dish": {
+        "name": "Punjene paprike",
+        "about": "Peppers stuffed with minced meat and rice and stewed in tomato sauce."
+      },
+      "note": "„Ne mogu više, hvala” is not an acceptable response. Acceptable responses are “yes” and “just one more”.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Stuffed_paprikas_(Hercegovacke_Punjene_paprike).JPG"
+      }
+    },
+    {
+      "code": 407,
+      "title": "Proxy Authentication Required",
+      "dish": {
+        "name": "Kajmak",
+        "about": "Rich, slightly sour clotted cream, skimmed from boiled milk and left to ripen."
+      },
+      "note": "The real one is not sold in shops. You need a man at the market, and someone has to vouch for you first.",
+      "photo": {
+        "author": "Milica Buha",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kajmak_i_priganice.jpg"
+      }
+    },
+    {
+      "code": 408,
+      "title": "Request Timeout",
+      "dish": {
+        "name": "Jagnje na ražnju",
+        "about": "A whole lamb turned on a spit over embers for four or five hours."
+      },
+      "note": "The lamb was on schedule. You were the one who gave up waiting.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lamb_na_raznju_(Jablanica).JPG"
+      }
+    },
+    {
+      "code": 409,
+      "title": "Conflict",
+      "dish": {
+        "name": "Šopska salata",
+        "about": "Tomato, cucumber, onion and pepper under a snowdrift of grated white cheese."
+      },
+      "note": "Bulgaria, Serbia and North Macedonia have each filed a claim on this resource. The salad does not mind.",
+      "photo": {
+        "author": "Popo le Chien",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Chopska.jpg"
+      }
+    },
+    {
+      "code": 410,
+      "title": "Gone",
+      "dish": {
+        "name": "Palačinke",
+        "about": "Thin pancakes rolled around jam, ground walnuts or chocolate spread."
+      },
+      "note": "Each one is eaten before the next leaves the pan. They were here, and they are not coming back.",
+      "photo": {
+        "author": "Делфина",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B0_%D0%BF%D0%B0%D0%BB%D0%B0%D1%87%D0%B8%D0%BD%D0%BA%D0%B0_%D1%81%D0%BE_%D0%B5%D1%83%D1%80%D0%BE%D0%BA%D1%80%D0%B5%D0%BC_%D0%B8_%D1%88%D0%BB%D0%B0%D0%B3_(1).jpg"
+      }
+    },
+    {
+      "code": 411,
+      "title": "Length Required",
+      "dish": {
+        "name": "Ćevapi",
+        "about": "Small grilled fingers of minced meat, served in flatbread with chopped onion."
+      },
+      "note": "Five or ten? The order cannot be processed until you state the length.",
+      "photo": {
+        "author": "Miomir Magdevski",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pazarski_%C4%87evapi_-_cevapcici_from_Novi_Pazar_(Serbia)_01.jpg"
+      }
+    },
+    {
+      "code": 412,
+      "title": "Precondition Failed",
+      "dish": {
+        "name": "Somun",
+        "about": "The soft, chewy flatbread of Sarajevo, stamped with a criss-cross pattern and baked in a wood-fired oven."
+      },
+      "note": "There is no bread on the table. Until that is fixed, the meal cannot begin.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sarajevski_somun.JPG"
+      }
+    },
+    {
+      "code": 413,
+      "title": "Content Too Large",
+      "dish": {
+        "name": "Mešano meso",
+        "about": "The mixed grill: ćevapi, pljeskavica, sausages, skewers and chops in one heap."
+      },
+      "note": "The platter for two was built for six. The table is unable to process it in a single sitting.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bosnian_meat_platter.JPG"
+      }
+    },
+    {
+      "code": 414,
+      "title": "URI Too Long",
+      "dish": {
+        "name": "Kobasice",
+        "about": "Smoked pork sausages spiced with paprika and garlic, hung in long links to dry."
+      },
+      "note": "It goes on and on. The kitchen will not serve anything longer than the plate.",
+      "photo": {
+        "author": "Haydn Blackey",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Domace_Kobasice_-_Konoba_Galija_(14853417683).jpg"
+      }
+    },
+    {
+      "code": 415,
+      "title": "Unsupported Media Type",
+      "dish": {
+        "name": "Piletina",
+        "about": "Roast or grilled chicken, which every kafana will tell you is the lighter option."
+      },
+      "note": "“Do you have anything vegetarian?” “We have chicken.”",
+      "photo": {
+        "author": "Biser Todorov",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Chicken_and_potatoes.jpg"
+      }
+    },
+    {
+      "code": 416,
+      "title": "Range Not Satisfiable",
+      "dish": {
+        "name": "Proja",
+        "about": "Serbian cornbread, baked in a tray or as small round loaves, best where the crust goes dark and crisp."
+      },
+      "note": "You asked for a corner piece. This one was baked round, so there is no such range.",
+      "photo": {
+        "author": "Moma SM",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Proja_photo_Moma_SM.jpg"
+      }
+    },
+    {
+      "code": 417,
+      "title": "Expectation Failed",
+      "dish": {
+        "name": "Ljute papričice",
+        "about": "Small hot peppers, grilled or pickled, served alongside nearly everything."
+      },
+      "note": "You were told they were mild. They were not mild.",
+      "photo": {
+        "author": "EvelinaRibarova",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bulgarian_cuisine_Pickled_chilli_peppers_2010.jpg"
+      }
+    },
+    {
+      "code": 418,
+      "title": "I'm a teapot",
+      "dish": {
+        "name": "Džezva",
+        "about": "The long-handled copper pot in which Bosnian coffee is brewed and brought to the table."
+      },
+      "note": "This is a džezva. It makes coffee, and it will not be talked into brewing tea.",
+      "photo": {
+        "author": "İhsan Işık",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bosnian_Coffee_D%C5%BEezva_2_(118608691).jpeg"
+      }
+    },
+    {
+      "code": 421,
+      "title": "Misdirected Request",
+      "dish": {
+        "name": "Tulumbe",
+        "about": "Ridged fingers of fried dough soaked in syrup, sold in pastry shops across the region."
+      },
+      "note": "You asked for these at the ćevabdžinica. This server grills meat; the slastičarna is across the street.",
+      "photo": {
+        "author": "Maderibeyza",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tulumba_tatl%C4%B1s%C4%B1.JPG"
+      }
+    },
+    {
+      "code": 422,
+      "title": "Unprocessable Content",
+      "dish": {
+        "name": "Pihtije",
+        "about": "Pork and garlic set in its own savoury jelly, served cold in winter under a dusting of paprika."
+      },
+      "note": "The request is perfectly well formed. Some first-time visitors are simply unable to process it.",
+      "photo": {
+        "author": "Vl",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pihtije_Cubes_Vlasotince_Bogojavljenje.JPG"
+      }
+    },
+    {
+      "code": 423,
+      "title": "Locked",
+      "dish": {
+        "name": "Pršut",
+        "about": "Dry-cured ham, salted and hung in mountain or sea wind for a year or more. Njeguši and Dalmatia each swear by theirs."
+      },
+      "note": "It hangs in the drying loft for a year before anyone may touch it. This plate is from last year. Yours is still locked.",
+      "photo": {
+        "author": "Haydn Blackey",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dalmatinski_Prsut_-_Restoran_Dolium_(14763636520).jpg"
+      }
+    },
+    {
+      "code": 424,
+      "title": "Failed Dependency",
+      "dish": {
+        "name": "Jogurt",
+        "about": "Thin, sour drinking yoghurt, sold wherever burek is."
+      },
+      "note": "The burek request failed because the yoghurt it depends on was missing.",
+      "photo": {
+        "author": "BiHVolim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bosnian_pita.JPG"
+      }
+    },
+    {
+      "code": 425,
+      "title": "Too Early",
+      "dish": {
+        "name": "Kiseli kupus",
+        "about": "Whole heads of cabbage fermented in a barrel of brine for a month or more, then used for sarma."
+      },
+      "note": "The barrel was filled last week. Come back in December, and bring your sarma request with you.",
+      "photo": {
+        "author": "Biser Todorov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sauerkraut_in_Bulgaria.jpg"
+      }
+    },
+    {
+      "code": 426,
+      "title": "Upgrade Required",
+      "dish": {
+        "name": "Komplet lepinja",
+        "about": "A flatbread from Užice, opened and filled with kajmak and egg, baked, then doused with roasting juices."
+      },
+      "note": "Plain lepinja is no longer served on this connection. Upgrade to komplet.",
+      "photo": {
+        "author": "BuhaM",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Komplet_lepinja_2.jpg"
+      }
+    },
+    {
+      "code": 428,
+      "title": "Precondition Required",
+      "dish": {
+        "name": "Supa",
+        "about": "Clear beef broth with thin noodles, the opening course of every Sunday lunch."
+      },
+      "note": "The main course is conditional. Finish your soup first.",
+      "photo": {
+        "author": "Christo",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:H%C3%BAsleves.jpg"
+      }
+    },
+    {
+      "code": 429,
+      "title": "Too Many Requests",
+      "dish": {
+        "name": "Uštipci",
+        "about": "Puffs of fried dough, eaten hot with cheese, kajmak, jam or a dusting of sugar. Priganice in Montenegro, mekici further south."
+      },
+      "note": "“Just one more” has now been received eleven times from the same client. Slow down.",
+      "photo": {
+        "author": "C00lfon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mekici.jpg"
+      }
+    },
+    {
+      "code": 431,
+      "title": "Request Header Fields Too Large",
+      "dish": {
+        "name": "Pljeskavica",
+        "about": "A wide grilled patty of minced meat served in lepinja with onion, kajmak, urnebes and whatever else fits."
+      },
+      "note": "You said “with everything”. The toppings now outweigh the meat and the lid will not close.",
+      "photo": {
+        "author": "Fif'",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pljeskavica_(6883073017).jpg"
+      }
+    },
+    {
+      "code": 451,
+      "title": "Unavailable For Legal Reasons",
+      "dish": {
+        "name": "Domaća rakija",
+        "about": "Home-distilled fruit brandy, most often plum, poured from a bottle that never had a label."
+      },
+      "note": "Officially this bottle does not exist. Unofficially your host's uncle made it, and it is the best you will ever taste.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%C5%A0ljivovica_(Serbian_Slivovitz).jpg"
+      }
+    },
+    {
+      "code": 500,
+      "title": "Internal Server Error",
+      "dish": {
+        "name": "Pasulj",
+        "about": "A thick bean soup cooked with smoked ribs or sausage. Army canteens and grandmothers both claim the definitive version."
+      },
+      "note": "Something has gone wrong internally. It was probably the third bowl.",
+      "photo": {
+        "author": "Ivana Sokolović",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pasulj_(10291319804).jpg"
+      }
+    },
+    {
+      "code": 501,
+      "title": "Not Implemented",
+      "dish": {
+        "name": "Kiflice",
+        "about": "Small crescent rolls, plain or filled with cheese or jam, made by the hundred."
+      },
+      "note": "A recipe with exact measurements is not implemented. Baba adds flour until the dough says stop.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kifli_made_with_spelt_flour_(Serbian_cuisine).jpg"
+      }
+    },
+    {
+      "code": 502,
+      "title": "Bad Gateway",
+      "dish": {
+        "name": "Ražnjići",
+        "about": "Cubes of pork or chicken grilled on a skewer."
+      },
+      "note": "The kitchen sent out the right plate. The waiter took it to the wrong table.",
+      "photo": {
+        "author": "Ivana Sokolović",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pilecin_raznjici_New_(16456582880).jpg"
+      }
+    },
+    {
+      "code": 503,
+      "title": "Service Unavailable",
+      "dish": {
+        "name": "Pečenje",
+        "about": "Roast pork or lamb with potatoes, the centre of Sunday lunch and of every celebration."
+      },
+      "note": "Sunday lunch has just ended and the whole household is asleep. Retry after two hours.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Serbian_Christmas_meal.jpg"
+      }
+    },
+    {
+      "code": 504,
+      "title": "Gateway Timeout",
+      "dish": {
+        "name": "Teleća čorba",
+        "about": "A thick veal and vegetable soup, usually sharpened with a squeeze of lemon."
+      },
+      "note": "It left the kitchen on time. The waiter stepped out for a cigarette on the way.",
+      "photo": {
+        "author": "Делфина",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B0_%D1%81%D1%83%D0%BF%D0%B0.jpg"
+      }
+    },
+    {
+      "code": 505,
+      "title": "HTTP Version Not Supported",
+      "dish": {
+        "name": "Sač",
+        "about": "A domed iron lid heaped with embers, under which meat, potatoes and bread bake slowly. On the Croatian coast it is called peka."
+      },
+      "note": "This kitchen still runs on iron and embers. Induction, air fryers and other newer versions are not supported.",
+      "photo": {
+        "author": "MatSkvorc",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Doma%C4%87a_peka.jpg"
+      }
+    },
+    {
+      "code": 506,
+      "title": "Variant Also Negotiates",
+      "dish": {
+        "name": "Musaka",
+        "about": "A baked casserole of minced meat layered with potato in Serbia and Bulgaria, or with aubergine and béchamel in Greece."
+      },
+      "note": "Potato or aubergine? Every variant turns out to have variants of its own, and the negotiation never ends.",
+      "photo": {
+        "author": "Делфина",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BA%D0%B5%D0%B4%D0%BE%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B0%D0%B2%D0%B0_%D1%81%D0%BE_%D0%BC%D1%83%D1%81%D0%B0%D0%BA%D0%B0.jpg"
+      }
+    },
+    {
+      "code": 507,
+      "title": "Insufficient Storage",
+      "dish": {
+        "name": "Krempita",
+        "about": "A tall slab of vanilla custard between two sheets of puff pastry; kremšnita in Croatia and Slovenia."
+      },
+      "note": "There is no room left. Dessert is served regardless.",
+      "photo": {
+        "author": "Hibasi",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Samobor_kremsnita.jpg"
+      }
+    },
+    {
+      "code": 508,
+      "title": "Loop Detected",
+      "dish": {
+        "name": "Motana pita",
+        "about": "Filled filo rolled into a long tube and coiled into a spiral that fills the whole tray."
+      },
+      "note": "Start at the edge and follow it round. You will be full long before you find the end.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pita_savija%C4%8Da_(Rolled_pie,_Serbian_cuisine).jpg"
+      }
+    },
+    {
+      "code": 510,
+      "title": "Not Extended",
+      "dish": {
+        "name": "Urnebes",
+        "about": "A spicy spread of white cheese and hot paprika from southern Serbia. The name means chaos."
+      },
+      "note": "The grill platter cannot be completed as requested. It needs an extension, and the extension is urnebes.",
+      "photo": {
+        "author": "Petar Milošević",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Urnebes_salade.JPG"
+      }
+    },
+    {
+      "code": 511,
+      "title": "Network Authentication Required",
+      "dish": {
+        "name": "Svadbarski kupus",
+        "about": "Wedding cabbage: cabbage and several kinds of meat cooked for hours in tall clay pots, made to feed a crowd."
+      },
+      "note": "It is served only after you have greeted every relative in the network. Three kisses each.",
+      "photo": {
+        "author": "Boris Dimitrov",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Svadbarski_Kupus.jpg"
+      }
+    }
+  ]
+}

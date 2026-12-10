@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+{{template "head" .}}
+<title>{{.Item.Code}} {{.Item.Title}}: {{.Item.Dish.Name}} | {{.Name}}</title>
+<meta name="description" content="HTTP {{.Item.Code}} {{.Item.Title}}, served as {{.Item.Dish.Name}}. {{.Item.Note}}">
+<link rel="canonical" href="{{.Links.Page .Item.Code}}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{{.Item.Code}} {{.Item.Title}}: {{.Item.Dish.Name}}">
+<meta property="og:description" content="{{.Item.Note}}">
+<meta property="og:url" content="{{.Links.Page .Item.Code}}">
+<meta property="og:image" content="{{.Links.Image .Item.Code}}">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="cloth cloth-strip">
+  <div class="wrap">
+    <a class="tag" href="{{.Links.Home}}">{{.Name}}</a>
+  </div>
+</header>
+
+<main class="wrap item">
+  <figure class="item-poster">
+    <a href="{{.Links.Image .Item.Code}}">
+      <img src="{{.Links.Image .Item.Code}}" width="1000" height="875"
+           alt="Poster: {{.Item.Code}} {{.Item.Title}}, pictured as {{.Item.Dish.Name}}">
+    </a>
+  </figure>
+
+  <div class="item-text">
+    <h1 class="item-title">
+      <span class="item-code">{{.Item.Code}}</span>
+      {{.Item.Title}}
+    </h1>
+    <p class="item-course">
+      <a href="{{.Links.Home}}#{{.Course.Label}}">{{.Course.Label}} {{.Course.Name}}</a>
+    </p>
+
+    <p class="item-note">{{.Item.Note}}</p>
+
+    <h2 class="item-dish">{{.Item.Dish.Name}}</h2>
+    <p>{{.Item.Dish.About}}</p>
+
+    <div class="slips">
+      {{range .Slips}}{{template "slip" .}}{{end}}
+    </div>
+
+    <p class="credit">
+      Photo by {{.Item.Photo.Author}},
+      {{if .Item.Photo.LicenseURL}}<a href="{{.Item.Photo.LicenseURL}}">{{.Item.Photo.License}}</a>{{else}}{{.Item.Photo.License}}{{end}},
+      from <a href="{{.Item.Photo.Source}}">Wikimedia Commons</a>.
+    </p>
+  </div>
+
+  <nav class="pager" aria-label="Neighbouring status codes">
+    <a class="pager-prev" href="{{.Links.Page .Prev.Code}}">
+      <span class="pager-code">{{.Prev.Code}}</span> {{.Prev.Title}}
+    </a>
+    <a class="pager-all" href="{{.Links.Home}}">Whole menu</a>
+    <a class="pager-next" href="{{.Links.Page .Next.Code}}">
+      {{.Next.Title}} <span class="pager-code">{{.Next.Code}}</span>
+    </a>
+  </nav>
+</main>
+
+{{template "footer" .}}
+</body>
+</html>
